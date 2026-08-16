@@ -1,0 +1,7 @@
+{
+  "name": "BD TOPUP",
+  "description": "Fast, secure and reliable Free Fire top-up platform in Bangladesh with bKash and Nagad support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
